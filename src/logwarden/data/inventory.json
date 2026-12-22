@@ -1,0 +1,9 @@
+[
+  {"asset": "vpn-edge-01", "vendor": "Cisco", "product": "Adaptive Security Appliance", "internet_facing": true, "critical": true},
+  {"asset": "mail-gw-01", "vendor": "Barracuda Networks", "product": "Email Security Gateway", "internet_facing": true, "critical": true},
+  {"asset": "phones-01", "vendor": "Mitel", "product": "MiCollab", "internet_facing": true, "critical": false},
+  {"asset": "web-cms-01", "vendor": "Drupal", "product": "Core", "internet_facing": true, "critical": false},
+  {"asset": "vcenter-01", "vendor": "Broadcom", "product": "vCenter Server", "internet_facing": false, "critical": true},
+  {"asset": "exchange-01", "vendor": "Microsoft", "product": "Exchange Server", "internet_facing": true, "critical": true},
+  {"asset": "wiki-01", "vendor": "Atlassian", "product": "Confluence", "internet_facing": false, "critical": false}
+]

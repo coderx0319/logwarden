@@ -1,0 +1,3606 @@
+{
+"catalogVersion": "2026.12.18",
+"dateReleased": "2026-12-18T19:46:51.5617Z",
+"vulnerabilities": [
+{
+"cveID": "CVE-2026-152070",
+"vendorProject": "Acronis",
+"product": "Acronis Backup",
+"vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2027-01-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-152079",
+"vendorProject": "Acronis",
+"product": "Acronis Backup",
+"vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2027-01-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-146888",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-146879",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-146868",
+"vendorProject": "Mitel",
+"product": "MiCollab and MiVoice",
+"vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-146859",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-146857",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-155117",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-155111",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-155112",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+"dateAdded": "2026-12-18",
+"dueDate": "2026-12-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-151754",
+"vendorProject": "Barracuda Networks",
+"product": "Email Security Gateway (ESG)",
+"vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+"dateAdded": "2026-12-17",
+"dueDate": "2026-12-20",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-154269",
+"vendorProject": "Drupal",
+"product": "Core",
+"vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+"dateAdded": "2026-12-17",
+"dueDate": "2026-12-20",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133146",
+"vendorProject": "Ping Identity",
+"product": "PingAM",
+"vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+"dateAdded": "2026-12-17",
+"dueDate": "2026-12-20",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-32793",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-26771",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-3157",
+"vendorProject": "Google",
+"product": "Chromium",
+"vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-120017",
+"vendorProject": "SAP",
+"product": "NetWeaver AS ABAP and ABAP Platform",
+"vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-29927",
+"vendorProject": "Vercel",
+"product": "Next.js",
+"vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-86934",
+"vendorProject": "Claris",
+"product": "FileMaker Server",
+"vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-58072",
+"vendorProject": "Veeam",
+"product": "Service Provider Console",
+"vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-58073",
+"vendorProject": "Veeam",
+"product": "Service Provider Console",
+"vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-41225",
+"vendorProject": "F5",
+"product": "BIG-IP",
+"vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-54249",
+"vendorProject": "Adobe",
+"product": "Experience Manager",
+"vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-4576",
+"vendorProject": "Liferay",
+"product": "Portal and DXP",
+"vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-4123",
+"vendorProject": "Grafana",
+"product": "Grafana",
+"vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-4388",
+"vendorProject": "Liferay",
+"product": "Portal and DXP",
+"vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-46337",
+"vendorProject": "ADOdb",
+"product": "ADOdb",
+"vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-38474",
+"vendorProject": "Apache",
+"product": "HTTP Server",
+"vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-25608",
+"vendorProject": "Liferay",
+"product": "Portal and DXP",
+"vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-37152",
+"vendorProject": "Argo Project",
+"product": "Argo CD",
+"vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-45648",
+"vendorProject": "Apache",
+"product": "Tomcat",
+"vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-0342",
+"vendorProject": "Zyxel",
+"product": "Multiple Firewalls",
+"vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-142383",
+"vendorProject": "Fortinet",
+"product": "FortiWeb",
+"vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-131524",
+"vendorProject": "Cisco",
+"product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+"vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-145705",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
+"dateAdded": "2026-12-16",
+"dueDate": "2026-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-142119",
+"vendorProject": "ONLYOFFICE",
+"product": "Workspace",
+"vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+"dateAdded": "2026-12-15",
+"dueDate": "2026-12-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-123903",
+"vendorProject": "Broadcom",
+"product": "VMware vCenter Server",
+"vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+"dateAdded": "2026-12-15",
+"dueDate": "2026-12-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-140097",
+"vendorProject": "Vite",
+"product": "Vite",
+"vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+"dateAdded": "2026-12-11",
+"dueDate": "2026-12-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-136858",
+"vendorProject": "JetBrains",
+"product": "TeamCity",
+"vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+"dateAdded": "2026-12-10",
+"dueDate": "2026-12-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-147577",
+"vendorProject": "Fortinet",
+"product": "FortiAnalyzer and FortiManager",
+"vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+"dateAdded": "2026-12-10",
+"dueDate": "2026-12-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-0342",
+"vendorProject": "Palo Alto Networks",
+"product": "PAN-OS",
+"vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+"dateAdded": "2026-12-10",
+"dueDate": "2026-12-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-105519",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+"dateAdded": "2026-12-10",
+"dueDate": "2026-12-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-23871",
+"vendorProject": "Meta Platforms",
+"product": "WhatsApp",
+"vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-52910",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-142748",
+"vendorProject": "Microsoft",
+"product": ".NET Framework",
+"vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-12",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-145717",
+"vendorProject": "F5",
+"product": "BIG-IP APM",
+"vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-144435",
+"vendorProject": "F5",
+"product": "AI Guardrails and Red Team",
+"vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-131530",
+"vendorProject": "Cisco",
+"product": "Secure Email Gateway",
+"vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+"dateAdded": "2026-12-09",
+"dueDate": "2026-12-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-145693",
+"vendorProject": "Microsoft",
+"product": "Exchange Server",
+"vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+"dateAdded": "2026-12-07",
+"dueDate": "2026-12-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-139934",
+"vendorProject": "Microsoft",
+"product": "Azure API Management (APIM)",
+"vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+"dateAdded": "2026-12-04",
+"dueDate": "2026-12-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-87887",
+"vendorProject": "Acronis",
+"product": "Acronis Backup",
+"vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+"dateAdded": "2026-12-03",
+"dueDate": "2026-12-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-125160",
+"vendorProject": "TYPO3",
+"product": "TYPO3 CMS",
+"vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+"dateAdded": "2026-11-30",
+"dueDate": "2026-12-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-61500",
+"vendorProject": "Rejetto",
+"product": "HTTP File Server (HFS)",
+"vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"dateAdded": "2026-11-30",
+"dueDate": "2026-12-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-120705",
+"vendorProject": "OSGeo",
+"product": "GeoServer",
+"vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+"dateAdded": "2026-11-27",
+"dueDate": "2026-11-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-129243",
+"vendorProject": "OSGeo",
+"product": "GeoServer",
+"vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+"dateAdded": "2026-11-27",
+"dueDate": "2026-11-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-136716",
+"vendorProject": "Drupal",
+"product": "Core",
+"vulnerabilityName": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+"dateAdded": "2026-11-27",
+"dueDate": "2026-11-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-103406",
+"vendorProject": "Hewlett Packard Enterprise (HPE)",
+"product": "Juniper Session Smart Conductor and Session Smart Router",
+"vulnerabilityName": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133469",
+"vendorProject": "Vates",
+"product": "Xen Orchestra",
+"vulnerabilityName": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-41450",
+"vendorProject": "Danfoss",
+"product": "AK-SM 800A Series",
+"vulnerabilityName": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-12-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-25914",
+"vendorProject": "Danfoss",
+"product": "AK-SM 800A Series",
+"vulnerabilityName": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-25915",
+"vendorProject": "Danfoss",
+"product": "AK-SM 800A Series",
+"vulnerabilityName": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133324",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133275",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133311",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-12-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133303",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab XML Injection Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133323",
+"vendorProject": "Mitel",
+"product": "MiCollab",
+"vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+"dateAdded": "2026-11-25",
+"dueDate": "2026-11-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-132224",
+"vendorProject": "Optimizely",
+"product": "Web Experimentation",
+"vulnerabilityName": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+"dateAdded": "2026-11-24",
+"dueDate": "2026-11-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-131914",
+"vendorProject": "Idunno",
+"product": "AntiCsrf",
+"vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-11-24",
+"dueDate": "2026-11-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-132165",
+"vendorProject": "Drupal",
+"product": "Core",
+"vulnerabilityName": "Drupal Core Remote Code Execution Vulnerability",
+"dateAdded": "2026-11-24",
+"dueDate": "2026-11-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-133968",
+"vendorProject": "Project MONAI",
+"product": "MONAI Label",
+"vulnerabilityName": "Project MONAI MONAI Label Path Traversal Vulnerability",
+"dateAdded": "2026-11-23",
+"dueDate": "2026-11-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-134624",
+"vendorProject": "N-able",
+"product": "MailAssure",
+"vulnerabilityName": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-11-23",
+"dueDate": "2026-11-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-129448",
+"vendorProject": "Apache",
+"product": "Roller",
+"vulnerabilityName": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-11-20",
+"dueDate": "2026-11-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-123890",
+"vendorProject": "Broadcom",
+"product": "VMware vCenter",
+"vulnerabilityName": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-11-20",
+"dueDate": "2026-11-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-42884",
+"vendorProject": "SAP",
+"product": "NetWeaver",
+"vulnerabilityName": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+"dateAdded": "2026-11-20",
+"dueDate": "2026-11-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76466",
+"vendorProject": "Cisco",
+"product": "Expressway Series",
+"vulnerabilityName": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+"dateAdded": "2026-11-20",
+"dueDate": "2026-11-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-10441",
+"vendorProject": "Synology",
+"product": "DiskStation Manager (DSM)",
+"vulnerabilityName": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+"dateAdded": "2026-11-18",
+"dueDate": "2026-11-21",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-40217",
+"vendorProject": "BerriAI",
+"product": "LiteLLM",
+"vulnerabilityName": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+"dateAdded": "2026-11-18",
+"dueDate": "2026-12-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-90817",
+"vendorProject": "Vanderbilt University",
+"product": "Research Electronic Data Capture (REDCap)",
+"vulnerabilityName": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+"dateAdded": "2026-11-18",
+"dueDate": "2026-11-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-90436",
+"vendorProject": "Apache",
+"product": "Axis",
+"vulnerabilityName": "Apache Axis Unsafe Reflection Vulnerability",
+"dateAdded": "2026-11-18",
+"dueDate": "2026-11-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-115731",
+"vendorProject": "Perforce",
+"product": "Puppet Enterprise",
+"vulnerabilityName": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-11-17",
+"dueDate": "2026-12-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-114713",
+"vendorProject": "UnrealIRCd",
+"product": "UnrealIRCd",
+"vulnerabilityName": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+"dateAdded": "2026-11-13",
+"dueDate": "2026-11-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-123039",
+"vendorProject": "Check Point",
+"product": "Multiple Products",
+"vulnerabilityName": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+"dateAdded": "2026-11-13",
+"dueDate": "2026-11-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-124194",
+"vendorProject": "Microsoft",
+"product": "Office",
+"vulnerabilityName": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-111793",
+"vendorProject": "Openwave Messaging Limited",
+"product": "Webtop Media Transcoder",
+"vulnerabilityName": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20320",
+"vendorProject": "Cisco",
+"product": "BroadWorks",
+"vulnerabilityName": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-111560",
+"vendorProject": "Barracuda Networks",
+"product": "Multiple Products",
+"vulnerabilityName": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-116606",
+"vendorProject": "Barracuda Networks",
+"product": "Barracuda Email Security Gateway (ESG)",
+"vulnerabilityName": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-125350",
+"vendorProject": "Google",
+"product": "Chromium",
+"vulnerabilityName": "Google Chromium Use-After-Free Vulnerability",
+"dateAdded": "2026-11-10",
+"dueDate": "2026-11-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-102895",
+"vendorProject": "GPUStack",
+"product": "GPUStack",
+"vulnerabilityName": "GPUStack Improper Authentication Vulnerability",
+"dateAdded": "2026-11-09",
+"dueDate": "2026-11-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-123158",
+"vendorProject": "OpenBSD",
+"product": "OpenSSH",
+"vulnerabilityName": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+"dateAdded": "2026-11-09",
+"dueDate": "2026-11-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-116779",
+"vendorProject": "SignalWire",
+"product": "FreeSwitch",
+"vulnerabilityName": "SignalWire FreeSwitch Code Injection Vulnerability",
+"dateAdded": "2026-11-09",
+"dueDate": "2026-11-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-123218",
+"vendorProject": "IBM",
+"product": "Aspera Faspex",
+"vulnerabilityName": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+"dateAdded": "2026-11-09",
+"dueDate": "2026-11-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-19868",
+"vendorProject": "SonicWall",
+"product": "SonicOS SSLVPN",
+"vulnerabilityName": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+"dateAdded": "2026-11-06",
+"dueDate": "2026-11-20",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-27834",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Improper Authentication Vulnerability",
+"dateAdded": "2026-11-04",
+"dueDate": "2026-11-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-119977",
+"vendorProject": "WordPress",
+"product": "WordPress Core",
+"vulnerabilityName": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+"dateAdded": "2026-11-03",
+"dueDate": "2026-11-06",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-118527",
+"vendorProject": "Ivanti",
+"product": "Connect Secure",
+"vulnerabilityName": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
+"dateAdded": "2026-10-30",
+"dueDate": "2026-11-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-111357",
+"vendorProject": "Ivanti",
+"product": "Connect Secure",
+"vulnerabilityName": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-10-30",
+"dueDate": "2026-11-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-97229",
+"vendorProject": "GitLab",
+"product": "Community Edition and Enterprise Edition",
+"vulnerabilityName": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
+"dateAdded": "2026-10-29",
+"dueDate": "2026-11-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76418",
+"vendorProject": "Cisco",
+"product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
+"vulnerabilityName": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
+"dateAdded": "2026-10-29",
+"dueDate": "2026-11-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-41709",
+"vendorProject": "Broadcom",
+"product": "VMware ESX",
+"vulnerabilityName": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
+"dateAdded": "2026-10-28",
+"dueDate": "2026-11-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-46300",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Missing Initialization of a Variable Vulnerability",
+"dateAdded": "2026-10-28",
+"dueDate": "2026-10-31",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48356",
+"vendorProject": "Adobe",
+"product": "Commerce and Magento",
+"vulnerabilityName": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-10-27",
+"dueDate": "2026-11-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-111497",
+"vendorProject": "Google",
+"product": "Brotli",
+"vulnerabilityName": "Google Brotli Unchecked Return Value Vulnerability",
+"dateAdded": "2026-10-27",
+"dueDate": "2026-11-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-109618",
+"vendorProject": "PHP Group",
+"product": "PHP",
+"vulnerabilityName": "PHP Memory Corruption Vulnerability",
+"dateAdded": "2026-10-26",
+"dueDate": "2026-10-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-109619",
+"vendorProject": "PHP Group",
+"product": "PHP",
+"vulnerabilityName": "PHP Stale Internal Request-State Vulnerability",
+"dateAdded": "2026-10-26",
+"dueDate": "2026-10-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-114625",
+"vendorProject": "Arista",
+"product": "VeloCloud Orchestrator",
+"vulnerabilityName": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
+"dateAdded": "2026-10-23",
+"dueDate": "2026-10-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-110447",
+"vendorProject": "Collabora",
+"product": "Collabora Online \u2013 Built-in CODE Server",
+"vulnerabilityName": "Collabora Online \u2013 Built-in CODE Server OS Command Injection Vulnerability",
+"dateAdded": "2026-10-23",
+"dueDate": "2026-10-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-106931",
+"vendorProject": "EG Secure Solutions",
+"product": "SiteGuard Server Edition",
+"vulnerabilityName": "EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-10-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-96656",
+"vendorProject": "Plex",
+"product": "Media Server",
+"vulnerabilityName": "Plex Media Server External Control of File Name or Path Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-10-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-96655",
+"vendorProject": "Plex",
+"product": "Media Server",
+"vulnerabilityName": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-11-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-96654",
+"vendorProject": "Plex",
+"product": "Media Server",
+"vulnerabilityName": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-10-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-96652",
+"vendorProject": "Plex",
+"product": "Media Server",
+"vulnerabilityName": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-11-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-110936",
+"vendorProject": "Siemens",
+"product": "Software Center",
+"vulnerabilityName": "Siemens Software Center Uncontrolled Search Path Element Vulnerability",
+"dateAdded": "2026-10-20",
+"dueDate": "2026-11-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-102764",
+"vendorProject": "BeyondTrust",
+"product": "Remote Support",
+"vulnerabilityName": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
+"dateAdded": "2026-10-16",
+"dueDate": "2026-10-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-61624",
+"vendorProject": "Fortinet",
+"product": "Multiple Products",
+"vulnerabilityName": "Fortinet Multiple Products Path Traversal Vulnerability",
+"dateAdded": "2026-10-16",
+"dueDate": "2026-10-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21589",
+"vendorProject": "Atlassian",
+"product": "Multiple Products",
+"vulnerabilityName": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
+"dateAdded": "2026-10-15",
+"dueDate": "2026-10-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-105134",
+"vendorProject": "Ahsay",
+"product": "AhsayCBS",
+"vulnerabilityName": "Ahsay AhsayCBS Command Injection Vulnerability",
+"dateAdded": "2026-10-14",
+"dueDate": "2026-10-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76519",
+"vendorProject": "Cisco",
+"product": "Secure Email Gateway",
+"vulnerabilityName": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
+"dateAdded": "2026-10-14",
+"dueDate": "2026-10-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-105133",
+"vendorProject": "Ahsay",
+"product": "AhsayCBS",
+"vulnerabilityName": "Ahsay AhsayCBS Improper Authentication Vulnerability",
+"dateAdded": "2026-10-14",
+"dueDate": "2026-10-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-0322",
+"vendorProject": "Palo Alto Networks",
+"product": "PAN-OS",
+"vulnerabilityName": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
+"dateAdded": "2026-10-14",
+"dueDate": "2026-10-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-104935",
+"vendorProject": "Ivanti",
+"product": "Connect Secure",
+"vulnerabilityName": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
+"dateAdded": "2026-10-13",
+"dueDate": "2026-10-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-96951",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Command Injection Vulnerability",
+"dateAdded": "2026-10-13",
+"dueDate": "2026-10-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2015-5477",
+"vendorProject": "ISC",
+"product": "BIND",
+"vulnerabilityName": "ISC BIND Data Processing Errors Vulnerability",
+"dateAdded": "2026-10-08",
+"dueDate": "2026-10-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2016-3081",
+"vendorProject": "Apache",
+"product": "Struts",
+"vulnerabilityName": "Apache Struts Command Injection Vulnerability",
+"dateAdded": "2026-10-08",
+"dueDate": "2026-10-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-22894",
+"vendorProject": "Strapi",
+"product": "Strapi",
+"vulnerabilityName": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
+"dateAdded": "2026-10-08",
+"dueDate": "2026-10-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-3199",
+"vendorProject": "ONLYOFFICE",
+"product": "Docs",
+"vulnerabilityName": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
+"dateAdded": "2026-10-08",
+"dueDate": "2026-10-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2015-3306",
+"vendorProject": "ProFTPD",
+"product": "ProFTPD",
+"vulnerabilityName": "ProFTPD Improper Access Control Vulnerability",
+"dateAdded": "2026-10-08",
+"dueDate": "2026-10-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-88779",
+"vendorProject": "Citrix",
+"product": "NetScaler",
+"vulnerabilityName": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
+"dateAdded": "2026-10-04",
+"dueDate": "2026-10-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-102490",
+"vendorProject": "Zammad GmbH",
+"product": "Zammad",
+"vulnerabilityName": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
+"dateAdded": "2026-10-02",
+"dueDate": "2026-10-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-102489",
+"vendorProject": "Zammad GmbH",
+"product": "Zammad",
+"vulnerabilityName": "Zammad GmbH Zammad Session Fixation Vulnerability",
+"dateAdded": "2026-10-02",
+"dueDate": "2026-10-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-104286",
+"vendorProject": "Fortinet",
+"product": "FortiMail",
+"vulnerabilityName": "Fortinet FortiMail Path Traversal Vulnerability",
+"dateAdded": "2026-10-01",
+"dueDate": "2026-10-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76504",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
+"dateAdded": "2026-09-30",
+"dueDate": "2026-10-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-86950",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-09-29",
+"dueDate": "2026-10-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-88772",
+"vendorProject": "Citrix",
+"product": "NetScaler",
+"vulnerabilityName": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
+"dateAdded": "2026-09-27",
+"dueDate": "2026-09-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-88771",
+"vendorProject": "Citrix",
+"product": "NetScaler",
+"vulnerabilityName": "Citrix NetScaler Improper Input Validation Vulnerability",
+"dateAdded": "2026-09-27",
+"dueDate": "2026-09-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-67279",
+"vendorProject": "MikroTik",
+"product": "RouterOS",
+"vulnerabilityName": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
+"dateAdded": "2026-09-25",
+"dueDate": "2026-09-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-65660",
+"vendorProject": "Microsoft",
+"product": "SharePoint",
+"vulnerabilityName": "Microsoft SharePoint Code Injection Vulnerability",
+"dateAdded": "2026-09-25",
+"dueDate": "2026-09-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-87902",
+"vendorProject": "WordPress",
+"product": "Core",
+"vulnerabilityName": "WordPress Core Remote File Inclusion Vulnerability",
+"dateAdded": "2026-09-25",
+"dueDate": "2026-09-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-5430",
+"vendorProject": "WSO2",
+"product": "Multiple Products",
+"vulnerabilityName": "WSO2 Multiple Products Path Traversal Vulnerability",
+"dateAdded": "2026-09-24",
+"dueDate": "2026-09-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-71362",
+"vendorProject": "Adobe",
+"product": "Commerce and Magento",
+"vulnerabilityName": "Adobe Commerce and Magento Incorrect Authorization Vulnerability",
+"dateAdded": "2026-09-24",
+"dueDate": "2026-09-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-93952",
+"vendorProject": "Arista",
+"product": "VeloCloud Orchestrator",
+"vulnerabilityName": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
+"dateAdded": "2026-09-22",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-94127",
+"vendorProject": "F5",
+"product": "BIG-IP APM",
+"vulnerabilityName": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
+"dateAdded": "2026-09-22",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-93616",
+"vendorProject": "Check Point",
+"product": "Multiple Products",
+"vulnerabilityName": "Check Point Multiple Products Path Traversal Vulnerability",
+"dateAdded": "2026-09-22",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-85102",
+"vendorProject": "Check Point",
+"product": "Multiple Products",
+"vulnerabilityName": "Check Point Multiple Products Improper Certificate Validation Vulnerability",
+"dateAdded": "2026-09-22",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-7273",
+"vendorProject": "Zyxel",
+"product": "GS1900 Series Switches",
+"vulnerabilityName": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
+"dateAdded": "2026-09-21",
+"dueDate": "2026-09-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-39964",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Race Condition Vulnerability",
+"dateAdded": "2026-09-18",
+"dueDate": "2026-09-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-53266",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-09-18",
+"dueDate": "2026-09-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-39682",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
+"dateAdded": "2026-09-18",
+"dueDate": "2026-09-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-58704",
+"vendorProject": "Google",
+"product": "Pixel",
+"vulnerabilityName": "Google Pixel Improper Authorization Vulnerability",
+"dateAdded": "2026-09-16",
+"dueDate": "2026-09-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76460",
+"vendorProject": "Cisco",
+"product": "Identity Services Engine",
+"vulnerabilityName": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
+"dateAdded": "2026-09-16",
+"dueDate": "2026-09-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-87886",
+"vendorProject": "Acronis",
+"product": "Backup",
+"vulnerabilityName": "Acronis Backup Incorrect Default Permissions Vulnerability",
+"dateAdded": "2026-09-16",
+"dueDate": "2026-09-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-76461",
+"vendorProject": "Cisco",
+"product": "Secure Email Gateway",
+"vulnerabilityName": "Cisco Secure Email Gateway SQL Injection Vulnerability",
+"dateAdded": "2026-09-14",
+"dueDate": "2026-09-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-84869",
+"vendorProject": "ConnectWise",
+"product": "ScreenConnect",
+"vulnerabilityName": "ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability",
+"dateAdded": "2026-09-11",
+"dueDate": "2026-09-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-42016",
+"vendorProject": "JFrog",
+"product": "Artifactory",
+"vulnerabilityName": "JFrog Artifactory Incorrect Authorization Vulnerability",
+"dateAdded": "2026-09-11",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-42018",
+"vendorProject": "JFrog",
+"product": "Artifactory",
+"vulnerabilityName": "JFrog Artifactory Improper Authentication Vulnerability",
+"dateAdded": "2026-09-11",
+"dueDate": "2026-09-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-85706",
+"vendorProject": "GitLab",
+"product": "Community Edition and Enterprise Edition",
+"vulnerabilityName": "GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability",
+"dateAdded": "2026-09-11",
+"dueDate": "2026-09-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-86060",
+"vendorProject": "MikroTik",
+"product": "RouterOS",
+"vulnerabilityName": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
+"dateAdded": "2026-09-10",
+"dueDate": "2026-09-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-67277",
+"vendorProject": "MikroTik",
+"product": "RouterOS",
+"vulnerabilityName": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-09-10",
+"dueDate": "2026-09-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-19490",
+"vendorProject": "Citrix",
+"product": "NetScaler",
+"vulnerabilityName": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-09-09",
+"dueDate": "2026-09-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-25249",
+"vendorProject": "Fortinet",
+"product": "Multiple Products",
+"vulnerabilityName": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
+"dateAdded": "2026-09-09",
+"dueDate": "2026-09-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-87491",
+"vendorProject": "Google",
+"product": "Chromium V8",
+"vulnerabilityName": "Google Chromium V8 Out of Bounds Write Vulnerability",
+"dateAdded": "2026-09-09",
+"dueDate": "2026-09-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20079",
+"vendorProject": "Cisco",
+"product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
+"vulnerabilityName": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-09-09",
+"dueDate": "2026-09-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-75650",
+"vendorProject": "Adobe",
+"product": "Commerce and Magento",
+"vulnerabilityName": "Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability",
+"dateAdded": "2026-09-08",
+"dueDate": "2026-09-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-81963",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Link Following Vulnerability",
+"dateAdded": "2026-09-08",
+"dueDate": "2026-09-22",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-86218",
+"vendorProject": "N-able",
+"product": "N-central",
+"vulnerabilityName": "N-able N-central Static Code Injection Vulnerability",
+"dateAdded": "2026-09-08",
+"dueDate": "2026-09-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-85880",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Heap-Based Buffer Overflow Vulnerability",
+"dateAdded": "2026-09-08",
+"dueDate": "2026-09-22",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-85046",
+"vendorProject": "Google",
+"product": "Chromium V8",
+"vulnerabilityName": "Google Chromium V8 Type Confusion Vulnerability",
+"dateAdded": "2026-09-04",
+"dueDate": "2026-09-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-59822",
+"vendorProject": "BerriAI",
+"product": "LiteLLM",
+"vulnerabilityName": "BerriAI LiteLLM Improper Authentication Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48710",
+"vendorProject": "Kludex",
+"product": "Starlette",
+"vulnerabilityName": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-49869",
+"vendorProject": "Kestra",
+"product": "Kestra OSS",
+"vulnerabilityName": "Kestra OSS OS Command Injection Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-82329",
+"vendorProject": "JFrog",
+"product": "Artifactory",
+"vulnerabilityName": "JFrog Artifactory Improper Authentication Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-9586",
+"vendorProject": "Sangoma",
+"product": "Switchvox",
+"vulnerabilityName": "Sangoma Switchvox SQL Injection Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-83548",
+"vendorProject": "SonicWall",
+"product": "SMA1000 Appliances",
+"vulnerabilityName": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-83549",
+"vendorProject": "SonicWall",
+"product": "SMA1000 Appliances",
+"vulnerabilityName": "SonicWall SMA1000 Appliances OS Command Injection Vulnerability",
+"dateAdded": "2026-09-02",
+"dueDate": "2026-09-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-82078",
+"vendorProject": "PaperCut",
+"product": "NG/MF",
+"vulnerabilityName": "PaperCut NG/MF Unsafe Reflection Vulnerability",
+"dateAdded": "2026-08-31",
+"dueDate": "2026-09-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-81578",
+"vendorProject": "PaperCut",
+"product": "NG/MF",
+"vulnerabilityName": "PaperCut NG/MF Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-08-31",
+"dueDate": "2026-09-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-49105",
+"vendorProject": "ownCloud",
+"product": "ownCloud",
+"vulnerabilityName": "ownCloud Improper Authentication Vulnerability",
+"dateAdded": "2026-08-27",
+"dueDate": "2026-08-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-53362",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Unspecified Vulnerability",
+"dateAdded": "2026-08-27",
+"dueDate": "2026-08-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-66384",
+"vendorProject": "JFrog",
+"product": "Artifactory",
+"vulnerabilityName": "JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability",
+"dateAdded": "2026-08-27",
+"dueDate": "2026-09-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-23758",
+"vendorProject": "Ajax.NET Professional",
+"product": "Ajax.NET Professional",
+"vulnerabilityName": "Ajax.NET Professional Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-09-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2015-3246",
+"vendorProject": "Red Hat",
+"product": "Libuser",
+"vulnerabilityName": "Red Hat Libuser Race Condition Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-09-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2015-5287",
+"vendorProject": "Red Hat",
+"product": "Automatic Bug Reporting Tool",
+"vulnerabilityName": "Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-09-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-0995",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-08-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-8452",
+"vendorProject": "Citrix",
+"product": "NetScaler ADC and NetScaler Gateway",
+"vulnerabilityName": "Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-08-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2019-1068",
+"vendorProject": "Microsoft",
+"product": "SQL Server",
+"vulnerabilityName": "Microsoft SQL Server Remote Code Execution Vulnerability",
+"dateAdded": "2026-08-26",
+"dueDate": "2026-08-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-60004",
+"vendorProject": "Gitea",
+"product": "Gitea",
+"vulnerabilityName": "Gitea Code Injection Vulnerability",
+"dateAdded": "2026-08-25",
+"dueDate": "2026-08-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21962",
+"vendorProject": "Oracle",
+"product": "HTTP Server and Oracle Weblogic Server Proxy Plug-in",
+"vulnerabilityName": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
+"dateAdded": "2026-08-24",
+"dueDate": "2026-08-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-73570",
+"vendorProject": "Synacor",
+"product": "Zimbra Collaboration Suite (ZCS)",
+"vulnerabilityName": "Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability",
+"dateAdded": "2026-08-21",
+"dueDate": "2026-08-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-72530",
+"vendorProject": "TrueConf",
+"product": "Server",
+"vulnerabilityName": "TrueConf Server Code Injection Vulnerability",
+"dateAdded": "2026-08-20",
+"dueDate": "2026-09-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-72529",
+"vendorProject": "TrueConf",
+"product": "Server",
+"vulnerabilityName": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-08-20",
+"dueDate": "2026-08-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-64849",
+"vendorProject": "MLflow",
+"product": "MLflow",
+"vulnerabilityName": "MLflow Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-08-19",
+"dueDate": "2026-09-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-33824",
+"vendorProject": "Microsoft",
+"product": "Internet Key Exchange (IKE) Service Extensions",
+"vulnerabilityName": "Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability",
+"dateAdded": "2026-08-18",
+"dueDate": "2026-08-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-59310",
+"vendorProject": "Broadcom",
+"product": "VMware vCenter",
+"vulnerabilityName": "Broadcom VMware vCenter Path Traversal Vulnerability",
+"dateAdded": "2026-08-18",
+"dueDate": "2026-08-21",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-55040",
+"vendorProject": "Microsoft",
+"product": "SharePoint",
+"vulnerabilityName": "Microsoft SharePoint Weak Authentication Vulnerability",
+"dateAdded": "2026-08-18",
+"dueDate": "2026-08-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-65400",
+"vendorProject": "Apple",
+"product": "macOS",
+"vulnerabilityName": "Apple macOS Improper Authentication Vulnerability",
+"dateAdded": "2026-08-18",
+"dueDate": "2026-08-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-62593",
+"vendorProject": "Ray-Project",
+"product": "Ray",
+"vulnerabilityName": "Ray-Project Ray Code Injection Vulnerability",
+"dateAdded": "2026-08-17",
+"dueDate": "2026-08-20",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20349",
+"vendorProject": "Cisco",
+"product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
+"vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability",
+"dateAdded": "2026-08-11",
+"dueDate": "2026-08-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-68820",
+"vendorProject": "Microsoft",
+"product": "Windows Ancillary Function Driver for WinSock",
+"vulnerabilityName": "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
+"dateAdded": "2026-08-11",
+"dueDate": "2026-08-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-72898",
+"vendorProject": "Metabase",
+"product": "Metabase",
+"vulnerabilityName": "Metabase SQL Injection Vulnerability",
+"dateAdded": "2026-08-11",
+"dueDate": "2026-08-14",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-8037",
+"vendorProject": "Progress",
+"product": "LoadMaster",
+"vulnerabilityName": "Progress LoadMaster Command Injection Vulnerability",
+"dateAdded": "2026-08-07",
+"dueDate": "2026-08-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-63077",
+"vendorProject": "JetBrains",
+"product": "TeamCity",
+"vulnerabilityName": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-08-05",
+"dueDate": "2026-08-08",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-18556",
+"vendorProject": "N-able",
+"product": "N-central",
+"vulnerabilityName": "N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-08-04",
+"dueDate": "2026-08-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34486",
+"vendorProject": "Apache",
+"product": "Tomcat",
+"vulnerabilityName": "Apache Tomcat Missing Encryption of Sensitive Data Vulnerability",
+"dateAdded": "2026-08-04",
+"dueDate": "2026-08-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-9198",
+"vendorProject": "IBM",
+"product": "Langflow",
+"vulnerabilityName": "IBM Langflow Code Injection Vulnerability",
+"dateAdded": "2026-08-04",
+"dueDate": "2026-08-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-18577",
+"vendorProject": "N-able",
+"product": "N-central",
+"vulnerabilityName": "N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-08-03",
+"dueDate": "2026-08-06",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20316",
+"vendorProject": "Cisco",
+"product": "Secure Firewall Management Center (FMC)",
+"vulnerabilityName": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
+"dateAdded": "2026-07-29",
+"dueDate": "2026-08-01",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2025-68686",
+"vendorProject": "Fortinet",
+"product": "FortiOS",
+"vulnerabilityName": "Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
+"dateAdded": "2026-07-27",
+"dueDate": "2026-08-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-16812",
+"vendorProject": "Arista",
+"product": "VeloCloud Orchestrator",
+"vulnerabilityName": "Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability",
+"dateAdded": "2026-07-27",
+"dueDate": "2026-07-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-16232",
+"vendorProject": "Check Point",
+"product": "SmartConsole",
+"vulnerabilityName": "Check Point SmartConsole Improper Authentication Vulnerability",
+"dateAdded": "2026-07-22",
+"dueDate": "2026-07-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-50522",
+"vendorProject": "Microsoft",
+"product": "SharePoint",
+"vulnerabilityName": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-07-22",
+"dueDate": "2026-07-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-60137",
+"vendorProject": "WordPress",
+"product": "Core",
+"vulnerabilityName": "WordPress Core SQL Injection Vulnerability",
+"dateAdded": "2026-07-21",
+"dueDate": "2026-08-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-63030",
+"vendorProject": "WordPress",
+"product": "Core",
+"vulnerabilityName": "WordPress Core Interpretation Conflict Vulnerability",
+"dateAdded": "2026-07-21",
+"dueDate": "2026-07-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-0770",
+"vendorProject": "Langflow",
+"product": "Langflow",
+"vulnerabilityName": "Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
+"dateAdded": "2026-07-21",
+"dueDate": "2026-07-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-27137",
+"vendorProject": "DD-WRT",
+"product": "DD-WRT",
+"vulnerabilityName": "DD-WRT Stack-Based Buffer Overflow Vulnerability",
+"dateAdded": "2026-07-21",
+"dueDate": "2026-07-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-58644",
+"vendorProject": "Microsoft",
+"product": "SharePoint",
+"vulnerabilityName": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-07-16",
+"dueDate": "2026-07-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-25089",
+"vendorProject": "Fortinet",
+"product": "FortiSandbox",
+"vulnerabilityName": "Fortinet FortiSandbox OS Command Injection Vulnerability",
+"dateAdded": "2026-07-16",
+"dueDate": "2026-07-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-39808",
+"vendorProject": "Fortinet",
+"product": "FortiSandbox",
+"vulnerabilityName": "Fortinet FortiSandbox OS Command Injection Vulnerability",
+"dateAdded": "2026-07-16",
+"dueDate": "2026-07-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-46817",
+"vendorProject": "Oracle",
+"product": "E-Business Suite",
+"vulnerabilityName": "Oracle E-Business Suite Improper Privilege Management Vulnerability",
+"dateAdded": "2026-07-15",
+"dueDate": "2026-07-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-4346",
+"vendorProject": "KNX Association",
+"product": "KNX Protocol Connection Authorization Option 1",
+"vulnerabilityName": "KNX Association KNX Protocol Connection Authorization Option 1 Overly Restrictive Account Lockout Mechanism Vulnerability",
+"dateAdded": "2026-07-15",
+"dueDate": "2026-07-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-56155",
+"vendorProject": "Microsoft",
+"product": "Active Directory Federation Services",
+"vulnerabilityName": "Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability",
+"dateAdded": "2026-07-14",
+"dueDate": "2026-07-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-56164",
+"vendorProject": "Microsoft",
+"product": "SharePoint Server",
+"vulnerabilityName": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-07-14",
+"dueDate": "2026-07-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-15409",
+"vendorProject": "SonicWall",
+"product": "SMA1000 Appliances",
+"vulnerabilityName": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-07-14",
+"dueDate": "2026-07-17",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-15410",
+"vendorProject": "SonicWall",
+"product": "SMA1000 Appliances",
+"vulnerabilityName": "SonicWall SMA1000 Appliances Code Injection Vulnerability",
+"dateAdded": "2026-07-14",
+"dueDate": "2026-07-17",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2008-4128",
+"vendorProject": "Cisco",
+"product": "IOS",
+"vulnerabilityName": "Cisco IOS Cross-Site Request Forgery Vulnerability",
+"dateAdded": "2026-07-13",
+"dueDate": "2026-07-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-56291",
+"vendorProject": "Balbooa",
+"product": "Forms",
+"vulnerabilityName": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-07-10",
+"dueDate": "2026-07-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48939",
+"vendorProject": "iCagenda",
+"product": "iCagenda",
+"vulnerabilityName": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-07-10",
+"dueDate": "2026-07-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48908",
+"vendorProject": "JoomShaper",
+"product": "SP Page Builder",
+"vulnerabilityName": "JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-07-07",
+"dueDate": "2026-07-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-55255",
+"vendorProject": "Langflow",
+"product": "Langflow",
+"vulnerabilityName": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
+"dateAdded": "2026-07-07",
+"dueDate": "2026-07-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-56290",
+"vendorProject": "Joomlack",
+"product": "Page Builder",
+"vulnerabilityName": "Joomlack Page Builder Improper Access Control Vulnerability",
+"dateAdded": "2026-07-07",
+"dueDate": "2026-07-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48282",
+"vendorProject": "Adobe",
+"product": "ColdFusion",
+"vulnerabilityName": "Adobe ColdFusion Path Traversal Vulnerability",
+"dateAdded": "2026-07-07",
+"dueDate": "2026-07-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-45659",
+"vendorProject": "Microsoft",
+"product": "SharePoint Server",
+"vulnerabilityName": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-07-01",
+"dueDate": "2026-07-04",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-48558",
+"vendorProject": "SimpleHelp",
+"product": "SimpleHelp",
+"vulnerabilityName": "SimpleHelp Authentication Bypass Vulnerability",
+"dateAdded": "2026-06-29",
+"dueDate": "2026-07-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-12569",
+"vendorProject": "PTC",
+"product": "Windchill and FlexPLM",
+"vulnerabilityName": "PTC Windchill and FlexPLM Improper Input Validation Vulnerability",
+"dateAdded": "2026-06-25",
+"dueDate": "2026-06-28",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-20230",
+"vendorProject": "Cisco",
+"product": "Unified Communications Manager",
+"vulnerabilityName": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-06-25",
+"dueDate": "2026-06-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-67038",
+"vendorProject": "Lantronix",
+"product": "EDS5000",
+"vulnerabilityName": "Lantronix EDS5000 Code Injection Vulnerability",
+"dateAdded": "2026-06-23",
+"dueDate": "2026-06-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34910",
+"vendorProject": "Ubiquiti",
+"product": "UniFi OS",
+"vulnerabilityName": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
+"dateAdded": "2026-06-23",
+"dueDate": "2026-06-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34909",
+"vendorProject": "Ubiquiti",
+"product": "UniFi OS",
+"vulnerabilityName": "Ubiquiti UniFi OS Path Traversal Vulnerability",
+"dateAdded": "2026-06-23",
+"dueDate": "2026-06-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34908",
+"vendorProject": "Ubiquiti",
+"product": "UniFi OS",
+"vulnerabilityName": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
+"dateAdded": "2026-06-23",
+"dueDate": "2026-06-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20253",
+"vendorProject": "Splunk",
+"product": "Enterprise",
+"vulnerabilityName": "Splunk Enterprise Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-06-18",
+"dueDate": "2026-06-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48907",
+"vendorProject": "Widget Factory",
+"product": "Joomla Content Editor",
+"vulnerabilityName": "Widget Factory Joomla Content Editor Improper Access Control Vulnerability",
+"dateAdded": "2026-06-16",
+"dueDate": "2026-06-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-54420",
+"vendorProject": "LiteSpeed",
+"product": "cPanel Plugin",
+"vulnerabilityName": "LiteSpeed cPanel Plugin UNIX Symbolic Link (Symlink) Following Vulnerability",
+"dateAdded": "2026-06-15",
+"dueDate": "2026-06-18",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20262",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Directory or Path Traversal Vulnerability",
+"dateAdded": "2026-06-15",
+"dueDate": "2026-06-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-35273",
+"vendorProject": "Oracle",
+"product": "PeopleSoft Enterprise PeopleTools",
+"vulnerabilityName": "Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-06-12",
+"dueDate": "2026-06-15",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-10520",
+"vendorProject": "Ivanti",
+"product": "Sentry",
+"vulnerabilityName": "Ivanti Sentry OS Command Injection Vulnerability",
+"dateAdded": "2026-06-11",
+"dueDate": "2026-06-14",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-11645",
+"vendorProject": "Google",
+"product": "Chromium V8",
+"vulnerabilityName": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
+"dateAdded": "2026-06-09",
+"dueDate": "2026-06-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-7473",
+"vendorProject": "Arista",
+"product": "Extensible Operating System",
+"vulnerabilityName": "Arista Extensible Operating System Incomplete Comparison with Missing Factors Vulnerability",
+"dateAdded": "2026-06-09",
+"dueDate": "2026-06-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20245",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Improper Encoding or Escaping of Output Vulnerability",
+"dateAdded": "2026-06-09",
+"dueDate": "2026-06-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-42271",
+"vendorProject": "BerriAI",
+"product": "LiteLLM",
+"vulnerabilityName": "BerriAI LiteLLM Command Injection Vulnerability",
+"dateAdded": "2026-06-08",
+"dueDate": "2026-06-22",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-50751",
+"vendorProject": "Check Point",
+"product": "Security Gateway",
+"vulnerabilityName": "Check Point Security Gateway Improper Authentication Vulnerability",
+"dateAdded": "2026-06-08",
+"dueDate": "2026-06-11",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-28318",
+"vendorProject": "SolarWinds",
+"product": "Serv-U",
+"vulnerabilityName": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
+"dateAdded": "2026-06-05",
+"dueDate": "2026-06-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-45247",
+"vendorProject": "Mirasvit",
+"product": "Mirasvit Full Page Cache Warmer",
+"vulnerabilityName": "Mirasvit Full Page Cache Warmer Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-06-03",
+"dueDate": "2026-06-06",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-0492",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Improper Authentication Vulnerability",
+"dateAdded": "2026-06-02",
+"dueDate": "2026-06-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-48595",
+"vendorProject": "Android",
+"product": "Framework",
+"vulnerabilityName": "Android Framework Integer Overflow Vulnerability",
+"dateAdded": "2026-06-02",
+"dueDate": "2026-06-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-21182",
+"vendorProject": "Oracle",
+"product": "WebLogic Server",
+"vulnerabilityName": "Oracle WebLogic Server Unspecified Vulnerability",
+"dateAdded": "2026-06-01",
+"dueDate": "2026-06-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-0257",
+"vendorProject": "Palo Alto Networks",
+"product": "PAN-OS",
+"vulnerabilityName": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+"dateAdded": "2026-05-29",
+"dueDate": "2026-06-01",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-48027",
+"vendorProject": "Nx",
+"product": "Nx Console",
+"vulnerabilityName": "Nx Console Embedded Malicious Code Vulnerability",
+"dateAdded": "2026-05-27",
+"dueDate": "2026-06-10",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-45321",
+"vendorProject": "TanStack",
+"product": "TanStack",
+"vulnerabilityName": "TanStack Unspecified Vulnerability",
+"dateAdded": "2026-05-27",
+"dueDate": "2026-06-10",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-8398",
+"vendorProject": "Daemon",
+"product": "Daemon Tools Lite",
+"vulnerabilityName": "Daemon Tools Lite Embedded Malicious Code Vulnerability",
+"dateAdded": "2026-05-27",
+"dueDate": "2026-05-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-48172",
+"vendorProject": "LiteSpeed",
+"product": "cPanel Plugin",
+"vulnerabilityName": "LiteSpeed cPanel Plugin Privilege Escalation Vulnerability",
+"dateAdded": "2026-05-26",
+"dueDate": "2026-05-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-9082",
+"vendorProject": "Drupal",
+"product": "Core",
+"vulnerabilityName": "Drupal Core SQL Injection Vulnerability",
+"dateAdded": "2026-05-22",
+"dueDate": "2026-05-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-34291",
+"vendorProject": "Langflow",
+"product": "Langflow",
+"vulnerabilityName": "Langflow Origin Validation Error Vulnerability",
+"dateAdded": "2026-05-21",
+"dueDate": "2026-06-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34926",
+"vendorProject": "Trend Micro",
+"product": "Apex One",
+"vulnerabilityName": "Trend Micro Apex One (On-Premise) Directory Traversal Vulnerability",
+"dateAdded": "2026-05-21",
+"dueDate": "2026-06-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2008-4250",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Buffer Overflow Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2009-1537",
+"vendorProject": "Microsoft",
+"product": "DirectX",
+"vulnerabilityName": "Microsoft DirectX NULL Byte Overwrite Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2009-3459",
+"vendorProject": "Adobe",
+"product": "Acrobat and Reader",
+"vulnerabilityName": "Adobe Acrobat and Reader Heap-Based Buffer Overflow Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2010-0249",
+"vendorProject": "Microsoft",
+"product": "Internet Explorer",
+"vulnerabilityName": "Microsoft Internet Explorer Use-After-Free Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2010-0806",
+"vendorProject": "Microsoft",
+"product": "Internet Explorer",
+"vulnerabilityName": "Microsoft Internet Explorer Use-After-Free Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-41091",
+"vendorProject": "Microsoft",
+"product": "Defender",
+"vulnerabilityName": "Microsoft Defender Link Following Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-45498",
+"vendorProject": "Microsoft",
+"product": "Defender",
+"vulnerabilityName": "Microsoft Defender Denial of Service Vulnerability",
+"dateAdded": "2026-05-20",
+"dueDate": "2026-06-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-42897",
+"vendorProject": "Microsoft",
+"product": "Microsoft",
+"vulnerabilityName": "Microsoft Exchange Server Cross-Site Scripting Vulnerability",
+"dateAdded": "2026-05-15",
+"dueDate": "2026-05-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20182",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability",
+"dateAdded": "2026-05-14",
+"dueDate": "2026-05-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-42208",
+"vendorProject": "BerriAI",
+"product": "LiteLLM",
+"vulnerabilityName": "BerriAI LiteLLM SQL Injection Vulnerability",
+"dateAdded": "2026-05-08",
+"dueDate": "2026-05-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-6973",
+"vendorProject": "Ivanti",
+"product": "Endpoint Manager Mobile (EPMM)",
+"vulnerabilityName": "Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability",
+"dateAdded": "2026-05-07",
+"dueDate": "2026-05-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-0300",
+"vendorProject": "Palo Alto Networks",
+"product": "PAN-OS",
+"vulnerabilityName": "Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability",
+"dateAdded": "2026-05-06",
+"dueDate": "2026-05-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-31431",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability",
+"dateAdded": "2026-05-01",
+"dueDate": "2026-05-15",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-41940",
+"vendorProject": "WebPros",
+"product": "cPanel & WHM and WP2 (WordPress Squared)",
+"vulnerabilityName": "WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-04-30",
+"dueDate": "2026-05-03",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2024-1708",
+"vendorProject": "ConnectWise",
+"product": "ScreenConnect",
+"vulnerabilityName": "ConnectWise ScreenConnect Path Traversal Vulnerability",
+"dateAdded": "2026-04-28",
+"dueDate": "2026-05-12",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-32202",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Protection Mechanism Failure Vulnerability",
+"dateAdded": "2026-04-28",
+"dueDate": "2026-05-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-29635",
+"vendorProject": "D-Link",
+"product": "DIR-823X",
+"vulnerabilityName": "D-Link DIR-823X Command Injection Vulnerability",
+"dateAdded": "2026-04-24",
+"dueDate": "2026-05-08",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-7399",
+"vendorProject": "Samsung",
+"product": "MagicINFO 9 Server",
+"vulnerabilityName": "Samsung MagicINFO 9 Server Path Traversal Vulnerability",
+"dateAdded": "2026-04-24",
+"dueDate": "2026-05-08",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-57728",
+"vendorProject": "SimpleHelp",
+"product": "SimpleHelp",
+"vulnerabilityName": "SimpleHelp Path Traversal Vulnerability",
+"dateAdded": "2026-04-24",
+"dueDate": "2026-05-08",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2024-57726",
+"vendorProject": "SimpleHelp",
+"product": "SimpleHelp",
+"vulnerabilityName": "SimpleHelp Missing Authorization Vulnerability",
+"dateAdded": "2026-04-24",
+"dueDate": "2026-05-08",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-39987",
+"vendorProject": "Marimo",
+"product": "Marimo",
+"vulnerabilityName": "Marimo Remote Code Execution Vulnerability",
+"dateAdded": "2026-04-23",
+"dueDate": "2026-05-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-33825",
+"vendorProject": "Microsoft",
+"product": "Defender",
+"vulnerabilityName": "Microsoft Defender Insufficient Granularity of Access Control Vulnerability",
+"dateAdded": "2026-04-22",
+"dueDate": "2026-05-06",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-20122",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manger",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-04-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20133",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-04-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-2749",
+"vendorProject": "Kentico",
+"product": "Kentico Xperience",
+"vulnerabilityName": "Kentico Xperience Path Traversal Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-05-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-27351",
+"vendorProject": "PaperCut",
+"product": "NG/MF",
+"vulnerabilityName": "PaperCut NG/MF Improper Authentication Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-05-04",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2025-48700",
+"vendorProject": "Synacor",
+"product": "Zimbra Collaboration Suite (ZCS)",
+"vulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-04-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20128",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-04-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-32975",
+"vendorProject": "Quest",
+"product": "KACE Systems Management Appliance (SMA)",
+"vulnerabilityName": "Quest KACE Systems Management Appliance (SMA) Improper Authentication Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-05-04",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-27199",
+"vendorProject": "JetBrains",
+"product": "TeamCity",
+"vulnerabilityName": "JetBrains TeamCity Relative Path Traversal Vulnerability",
+"dateAdded": "2026-04-20",
+"dueDate": "2026-05-04",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-34197",
+"vendorProject": "Apache",
+"product": "ActiveMQ",
+"vulnerabilityName": "Apache ActiveMQ Improper Input Validation Vulnerability",
+"dateAdded": "2026-04-16",
+"dueDate": "2026-04-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2009-0238",
+"vendorProject": "Microsoft",
+"product": "Office",
+"vulnerabilityName": "Microsoft Office Remote Code Execution",
+"dateAdded": "2026-04-14",
+"dueDate": "2026-04-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-32201",
+"vendorProject": "Microsoft",
+"product": "SharePoint Server",
+"vulnerabilityName": "Microsoft SharePoint Server Improper Input Validation Vulnerability",
+"dateAdded": "2026-04-14",
+"dueDate": "2026-04-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2012-1854",
+"vendorProject": "Microsoft",
+"product": "Visual Basic for Applications (VBA)",
+"vulnerabilityName": "Microsoft Visual Basic for Applications Insecure Library Loading Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-60710",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Link Following Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2023-21529",
+"vendorProject": "Microsoft",
+"product": "Exchange Server",
+"vulnerabilityName": "Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2023-36424",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Out-of-Bounds Read Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2020-9715",
+"vendorProject": "Adobe",
+"product": "Acrobat",
+"vulnerabilityName": "Adobe Acrobat Use-After-Free Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21643",
+"vendorProject": "Fortinet",
+"product": "FortiClient EMS",
+"vulnerabilityName": "Fortinet FortiClient EMS SQL Injection Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-34621",
+"vendorProject": "Adobe",
+"product": "Acrobat and Reader",
+"vulnerabilityName": "Adobe Acrobat and Reader Prototype Pollution Vulnerability",
+"dateAdded": "2026-04-13",
+"dueDate": "2026-04-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-1340",
+"vendorProject": "Ivanti",
+"product": "Endpoint Manager Mobile (EPMM)",
+"vulnerabilityName": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
+"dateAdded": "2026-04-08",
+"dueDate": "2026-04-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-35616",
+"vendorProject": "Fortinet",
+"product": "FortiClient EMS",
+"vulnerabilityName": "Fortinet FortiClient EMS Improper Access Control Vulnerability",
+"dateAdded": "2026-04-06",
+"dueDate": "2026-04-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-3502",
+"vendorProject": "TrueConf",
+"product": "Client",
+"vulnerabilityName": "TrueConf Client Download of Code Without Integrity Check Vulnerability",
+"dateAdded": "2026-04-02",
+"dueDate": "2026-04-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-5281",
+"vendorProject": "Google",
+"product": "Dawn",
+"vulnerabilityName": "Google Dawn Use-After-Free Vulnerability",
+"dateAdded": "2026-04-01",
+"dueDate": "2026-04-15",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-3055",
+"vendorProject": "Citrix",
+"product": "NetScaler",
+"vulnerabilityName": "Citrix NetScaler Out-of-Bounds Read Vulnerability",
+"dateAdded": "2026-03-30",
+"dueDate": "2026-04-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-53521",
+"vendorProject": "F5",
+"product": "BIG-IP",
+"vulnerabilityName": "F5 BIG-IP Stack-Based Buffer Overflow Vulnerability",
+"dateAdded": "2026-03-27",
+"dueDate": "2026-03-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-33634",
+"vendorProject": "Aquasecurity",
+"product": "Trivy",
+"vulnerabilityName": "Aquasecurity Trivy Embedded Malicious Code Vulnerability",
+"dateAdded": "2026-03-26",
+"dueDate": "2026-04-09",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-33017",
+"vendorProject": "Langflow",
+"product": "Langflow",
+"vulnerabilityName": "Langflow Code Injection Vulnerability",
+"dateAdded": "2026-03-25",
+"dueDate": "2026-04-08",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-32432",
+"vendorProject": "Craft CMS",
+"product": "Craft CMS",
+"vulnerabilityName": "Craft CMS Code Injection Vulnerability",
+"dateAdded": "2026-03-20",
+"dueDate": "2026-04-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-54068",
+"vendorProject": "Laravel",
+"product": "Livewire",
+"vulnerabilityName": "Laravel Livewire Code Injection Vulnerability",
+"dateAdded": "2026-03-20",
+"dueDate": "2026-04-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-43510",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Improper Locking Vulnerability",
+"dateAdded": "2026-03-20",
+"dueDate": "2026-04-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-43520",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Classic Buffer Overflow Vulnerability",
+"dateAdded": "2026-03-20",
+"dueDate": "2026-04-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-31277",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Buffer Overflow Vulnerability",
+"dateAdded": "2026-03-20",
+"dueDate": "2026-04-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20131",
+"vendorProject": "Cisco",
+"product": "Secure Firewall Management Center (FMC)",
+"vulnerabilityName": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-03-19",
+"dueDate": "2026-03-22",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2025-66376",
+"vendorProject": "Synacor",
+"product": "Zimbra Collaboration Suite (ZCS)",
+"vulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting Vulnerability",
+"dateAdded": "2026-03-18",
+"dueDate": "2026-04-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20963",
+"vendorProject": "Microsoft",
+"product": "SharePoint",
+"vulnerabilityName": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-03-18",
+"dueDate": "2026-03-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-47813",
+"vendorProject": "Wing FTP Server",
+"product": "Wing FTP Server",
+"vulnerabilityName": "Wing FTP Server Information Disclosure Vulnerability",
+"dateAdded": "2026-03-16",
+"dueDate": "2026-03-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-3910",
+"vendorProject": "Google",
+"product": "Chromium V8",
+"vulnerabilityName": "Google Chromium V8 Improper Restriction of Operations Within the Bounds of a Memory Buffer Vulnerability",
+"dateAdded": "2026-03-13",
+"dueDate": "2026-03-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-3909",
+"vendorProject": "Google",
+"product": "Skia",
+"vulnerabilityName": "Google Skia Out-of-Bounds Write Vulnerability",
+"dateAdded": "2026-03-13",
+"dueDate": "2026-03-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-68613",
+"vendorProject": "n8n",
+"product": "n8n",
+"vulnerabilityName": "n8n Improper Control of Dynamically-Managed Code Resources Vulnerability",
+"dateAdded": "2026-03-11",
+"dueDate": "2026-03-25",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-22054",
+"vendorProject": "Omnissa",
+"product": "Workspace One UEM",
+"vulnerabilityName": "Omnissa Workspace ONE Server-Side Request Forgery",
+"dateAdded": "2026-03-09",
+"dueDate": "2026-03-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-26399",
+"vendorProject": "SolarWinds",
+"product": "Web Help Desk",
+"vulnerabilityName": "SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-03-09",
+"dueDate": "2026-03-12",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-1603",
+"vendorProject": "Ivanti",
+"product": "Endpoint Manager (EPM)",
+"vulnerabilityName": "Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability",
+"dateAdded": "2026-03-09",
+"dueDate": "2026-03-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2017-7921",
+"vendorProject": "Hikvision",
+"product": "Multiple Products",
+"vulnerabilityName": "Hikvision Multiple Products Improper Authentication Vulnerability",
+"dateAdded": "2026-03-05",
+"dueDate": "2026-03-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-22681",
+"vendorProject": "Rockwell",
+"product": "Multiple Products",
+"vulnerabilityName": "Rockwell Multiple Products Insufficient Protected Credentials Vulnerability",
+"dateAdded": "2026-03-05",
+"dueDate": "2026-03-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-43000",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple products Use-After-Free Vulnerability",
+"dateAdded": "2026-03-05",
+"dueDate": "2026-03-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-30952",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Integer Overflow or Wraparound Vulnerability",
+"dateAdded": "2026-03-05",
+"dueDate": "2026-03-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-41974",
+"vendorProject": "Apple",
+"product": "iOS and iPadOS",
+"vulnerabilityName": "Apple iOS and iPadOS Use-After-Free Vulnerability",
+"dateAdded": "2026-03-05",
+"dueDate": "2026-03-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-22719",
+"vendorProject": "Broadcom",
+"product": "VMware Aria Operations",
+"vulnerabilityName": "Broadcom VMware Aria Operations Command Injection Vulnerability",
+"dateAdded": "2026-03-03",
+"dueDate": "2026-03-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21385",
+"vendorProject": "Qualcomm",
+"product": "Multiple Chipsets",
+"vulnerabilityName": "Qualcomm Multiple Chipsets Memory Corruption Vulnerability",
+"dateAdded": "2026-03-03",
+"dueDate": "2026-03-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-20775",
+"vendorProject": "Cisco",
+"product": "SD-WAN",
+"vulnerabilityName": "Cisco SD-WAN Path Traversal Vulnerability",
+"dateAdded": "2026-02-25",
+"dueDate": "2026-02-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20127",
+"vendorProject": "Cisco",
+"product": "Catalyst SD-WAN Controller and Manager",
+"vulnerabilityName": "Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability",
+"dateAdded": "2026-02-25",
+"dueDate": "2026-02-27",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-25108",
+"vendorProject": "Soliton Systems K.K",
+"product": "FileZen",
+"vulnerabilityName": "Soliton Systems K.K FileZen OS Command Injection Vulnerability",
+"dateAdded": "2026-02-24",
+"dueDate": "2026-03-17",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-49113",
+"vendorProject": "Roundcube",
+"product": "Webmail",
+"vulnerabilityName": "RoundCube Webmail Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-02-20",
+"dueDate": "2026-03-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-68461",
+"vendorProject": "Roundcube",
+"product": "Webmail",
+"vulnerabilityName": "RoundCube Webmail Cross-site Scripting Vulnerability",
+"dateAdded": "2026-02-20",
+"dueDate": "2026-03-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-22175",
+"vendorProject": "GitLab",
+"product": "GitLab",
+"vulnerabilityName": "GitLab Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-02-18",
+"dueDate": "2026-03-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-22769",
+"vendorProject": "Dell",
+"product": "RecoverPoint for Virtual Machines (RP4VMs)",
+"vulnerabilityName": "Dell RecoverPoint for Virtual Machines (RP4VMs) Use of Hard-coded Credentials Vulnerability",
+"dateAdded": "2026-02-18",
+"dueDate": "2026-02-21",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2020-7796",
+"vendorProject": "Synacor",
+"product": "Zimbra Collaboration Suite",
+"vulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability",
+"dateAdded": "2026-02-17",
+"dueDate": "2026-03-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-7694",
+"vendorProject": "TeamT5",
+"product": "ThreatSonar Anti-Ransomware",
+"vulnerabilityName": "TeamT5 ThreatSonar Anti-Ransomware Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-02-17",
+"dueDate": "2026-03-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2008-0015",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability",
+"dateAdded": "2026-02-17",
+"dueDate": "2026-03-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-2441",
+"vendorProject": "Google",
+"product": "Chromium",
+"vulnerabilityName": "Google Chromium CSS Use-After-Free Vulnerability",
+"dateAdded": "2026-02-17",
+"dueDate": "2026-03-10",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-1731",
+"vendorProject": "BeyondTrust",
+"product": "Remote Support (RS) and Privileged Remote Access (PRA)",
+"vulnerabilityName": "BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability",
+"dateAdded": "2026-02-13",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-20700",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Buffer Overflow Vulnerability",
+"dateAdded": "2026-02-12",
+"dueDate": "2026-03-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-43468",
+"vendorProject": "Microsoft",
+"product": "Configuration Manager",
+"vulnerabilityName": "Microsoft Configuration Manager SQL Injection Vulnerability",
+"dateAdded": "2026-02-12",
+"dueDate": "2026-03-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-15556",
+"vendorProject": "Notepad++",
+"product": "Notepad++",
+"vulnerabilityName": "Notepad++ Download of Code Without Integrity Check Vulnerability",
+"dateAdded": "2026-02-12",
+"dueDate": "2026-03-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-40536",
+"vendorProject": "SolarWinds",
+"product": "Web Help Desk",
+"vulnerabilityName": "SolarWinds Web Help Desk Security Control Bypass Vulnerability",
+"dateAdded": "2026-02-12",
+"dueDate": "2026-02-15",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21513",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft MSHTML Framework Protection Mechanism Failure Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21525",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows NULL Pointer Dereference Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21510",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Shell Protection Mechanism Failure Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21533",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Improper Privilege Management Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21519",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Type Confusion Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21514",
+"vendorProject": "Microsoft",
+"product": "Office",
+"vulnerabilityName": "Microsoft Office Word Reliance on Untrusted Inputs in a Security Decision Vulnerability",
+"dateAdded": "2026-02-10",
+"dueDate": "2026-03-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-11953",
+"vendorProject": "React Native Community",
+"product": "CLI",
+"vulnerabilityName": "React Native Community CLI OS Command Injection Vulnerability",
+"dateAdded": "2026-02-05",
+"dueDate": "2026-02-26",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-24423",
+"vendorProject": "SmarterTools",
+"product": "SmarterMail",
+"vulnerabilityName": "SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2026-02-05",
+"dueDate": "2026-02-26",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2021-39935",
+"vendorProject": "GitLab",
+"product": "Community and Enterprise Editions",
+"vulnerabilityName": "GitLab Community and Enterprise Editions Server-Side Request Forgery (SSRF) Vulnerability",
+"dateAdded": "2026-02-03",
+"dueDate": "2026-02-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-64328",
+"vendorProject": "Sangoma",
+"product": "FreePBX",
+"vulnerabilityName": "Sangoma FreePBX OS Command Injection Vulnerability",
+"dateAdded": "2026-02-03",
+"dueDate": "2026-02-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2019-19006",
+"vendorProject": "Sangoma",
+"product": "FreePBX",
+"vulnerabilityName": "Sangoma FreePBX Improper Authentication Vulnerability",
+"dateAdded": "2026-02-03",
+"dueDate": "2026-02-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-40551",
+"vendorProject": "SolarWinds",
+"product": "Web Help Desk",
+"vulnerabilityName": "SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability",
+"dateAdded": "2026-02-03",
+"dueDate": "2026-02-06",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-1281",
+"vendorProject": "Ivanti",
+"product": "Endpoint Manager Mobile (EPMM)",
+"vulnerabilityName": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
+"dateAdded": "2026-01-29",
+"dueDate": "2026-02-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-24858",
+"vendorProject": "Fortinet",
+"product": "Multiple Products",
+"vulnerabilityName": "Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-01-27",
+"dueDate": "2026-01-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2018-14634",
+"vendorProject": "Linux",
+"product": "Kernel",
+"vulnerabilityName": "Linux Kernel Integer Overflow Vulnerability",
+"dateAdded": "2026-01-26",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-52691",
+"vendorProject": "SmarterTools",
+"product": "SmarterMail",
+"vulnerabilityName": "SmarterTools SmarterMail Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2026-01-26",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-23760",
+"vendorProject": "SmarterTools",
+"product": "SmarterMail",
+"vulnerabilityName": "SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"dateAdded": "2026-01-26",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2026-24061",
+"vendorProject": "GNU",
+"product": "InetUtils",
+"vulnerabilityName": "GNU InetUtils Argument Injection Vulnerability",
+"dateAdded": "2026-01-26",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-21509",
+"vendorProject": "Microsoft",
+"product": "Office",
+"vulnerabilityName": "Microsoft Office Security Feature Bypass Vulnerability",
+"dateAdded": "2026-01-26",
+"dueDate": "2026-02-16",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2024-37079",
+"vendorProject": "Broadcom",
+"product": "VMware vCenter Server",
+"vulnerabilityName": "Broadcom VMware vCenter Server Out-of-bounds Write Vulnerability",
+"dateAdded": "2026-01-23",
+"dueDate": "2026-02-13",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-68645",
+"vendorProject": "Synacor",
+"product": "Zimbra Collaboration Suite (ZCS)",
+"vulnerabilityName": "Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability",
+"dateAdded": "2026-01-22",
+"dueDate": "2026-02-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-34026",
+"vendorProject": "Versa",
+"product": "Concerto",
+"vulnerabilityName": "Versa Concerto Improper Authentication Vulnerability",
+"dateAdded": "2026-01-22",
+"dueDate": "2026-02-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-31125",
+"vendorProject": "Vite",
+"product": "Vitejs",
+"vulnerabilityName": "Vite Vitejs Improper Access Control Vulnerability",
+"dateAdded": "2026-01-22",
+"dueDate": "2026-02-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-54313",
+"vendorProject": "Prettier",
+"product": "eslint-config-prettier",
+"vulnerabilityName": "Prettier eslint-config-prettier Embedded Malicious Code Vulnerability",
+"dateAdded": "2026-01-22",
+"dueDate": "2026-02-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20045",
+"vendorProject": "Cisco",
+"product": "Unified Communications Manager",
+"vulnerabilityName": "Cisco Unified Communications Products Code Injection Vulnerability",
+"dateAdded": "2026-01-21",
+"dueDate": "2026-02-11",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2026-20805",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Information Disclosure Vulnerability",
+"dateAdded": "2026-01-13",
+"dueDate": "2026-02-03",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-8110",
+"vendorProject": "Gogs",
+"product": "Gogs",
+"vulnerabilityName": "Gogs Path Traversal Vulnerability",
+"dateAdded": "2026-01-12",
+"dueDate": "2026-02-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2009-0556",
+"vendorProject": "Microsoft",
+"product": "Office",
+"vulnerabilityName": "Microsoft Office PowerPoint Code Injection Vulnerability",
+"dateAdded": "2026-01-07",
+"dueDate": "2026-01-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-37164",
+"vendorProject": "Hewlett Packard Enterprise (HPE)",
+"product": "OneView",
+"vulnerabilityName": "Hewlett Packard Enterprise (HPE) OneView Code Injection Vulnerability",
+"dateAdded": "2026-01-07",
+"dueDate": "2026-01-28",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-14847",
+"vendorProject": "MongoDB",
+"product": "MongoDB and MongoDB Server",
+"vulnerabilityName": "MongoDB and MongoDB Server Improper Handling of Length Parameter Inconsistency Vulnerability",
+"dateAdded": "2025-12-29",
+"dueDate": "2026-01-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2023-52163",
+"vendorProject": "Digiever",
+"product": "DS-2105 Pro",
+"vulnerabilityName": "Digiever DS-2105 Pro Missing Authorization Vulnerability",
+"dateAdded": "2025-12-22",
+"dueDate": "2026-01-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-14733",
+"vendorProject": "WatchGuard",
+"product": "Firebox",
+"vulnerabilityName": "WatchGuard Firebox Out of Bounds Write Vulnerability",
+"dateAdded": "2025-12-19",
+"dueDate": "2025-12-26",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2025-59374",
+"vendorProject": "ASUS",
+"product": "Live Update",
+"vulnerabilityName": "ASUS Live Update Embedded Malicious Code Vulnerability",
+"dateAdded": "2025-12-17",
+"dueDate": "2026-01-07",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-40602",
+"vendorProject": "SonicWall",
+"product": "SMA1000 appliance",
+"vulnerabilityName": "SonicWall SMA1000 Missing Authorization Vulnerability",
+"dateAdded": "2025-12-17",
+"dueDate": "2025-12-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-20393",
+"vendorProject": "Cisco",
+"product": "Multiple Products",
+"vulnerabilityName": "Cisco Multiple Products Improper Input Validation Vulnerability",
+"dateAdded": "2025-12-17",
+"dueDate": "2025-12-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-59718",
+"vendorProject": "Fortinet",
+"product": "Multiple Products",
+"vulnerabilityName": "Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability",
+"dateAdded": "2025-12-16",
+"dueDate": "2025-12-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-14611",
+"vendorProject": "Gladinet",
+"product": "CentreStack and Triofox",
+"vulnerabilityName": "Gladinet CentreStack and Triofox Hard Coded Cryptographic Vulnerability",
+"dateAdded": "2025-12-15",
+"dueDate": "2026-01-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-43529",
+"vendorProject": "Apple",
+"product": "Multiple Products",
+"vulnerabilityName": "Apple Multiple Products Use-After-Free WebKit Vulnerability",
+"dateAdded": "2025-12-15",
+"dueDate": "2026-01-05",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2018-4063",
+"vendorProject": "Sierra Wireless",
+"product": "AirLink ALEOS",
+"vulnerabilityName": "Sierra Wireless AirLink ALEOS Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2025-12-12",
+"dueDate": "2026-01-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-14174",
+"vendorProject": "Google",
+"product": "Chromium",
+"vulnerabilityName": "Google Chromium Out of Bounds Memory Access Vulnerability",
+"dateAdded": "2025-12-12",
+"dueDate": "2026-01-02",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-58360",
+"vendorProject": "OSGeo",
+"product": "GeoServer",
+"vulnerabilityName": "OSGeo GeoServer Improper Restriction of XML External Entity Reference Vulnerability",
+"dateAdded": "2025-12-11",
+"dueDate": "2026-01-01",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-6218",
+"vendorProject": "RARLAB",
+"product": "WinRAR",
+"vulnerabilityName": "RARLAB WinRAR Path Traversal Vulnerability",
+"dateAdded": "2025-12-09",
+"dueDate": "2025-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-62221",
+"vendorProject": "Microsoft",
+"product": "Windows",
+"vulnerabilityName": "Microsoft Windows Use After Free Vulnerability",
+"dateAdded": "2025-12-09",
+"dueDate": "2025-12-30",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2022-37055",
+"vendorProject": "D-Link",
+"product": "Routers",
+"vulnerabilityName": "D-Link Routers Buffer Overflow Vulnerability",
+"dateAdded": "2025-12-08",
+"dueDate": "2025-12-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-66644",
+"vendorProject": "Array Networks",
+"product": "ArrayOS AG",
+"vulnerabilityName": "Array Networks ArrayOS AG OS Command Injection Vulnerability",
+"dateAdded": "2025-12-08",
+"dueDate": "2025-12-29",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-55182",
+"vendorProject": "Meta",
+"product": "React Server Components",
+"vulnerabilityName": "Meta React Server Components Remote Code Execution Vulnerability",
+"dateAdded": "2025-12-05",
+"dueDate": "2025-12-12",
+"knownRansomwareCampaignUse": "Known"
+},
+{
+"cveID": "CVE-2021-26828",
+"vendorProject": "OpenPLC",
+"product": "ScadaBR",
+"vulnerabilityName": "OpenPLC ScadaBR Unrestricted Upload of File with Dangerous Type Vulnerability",
+"dateAdded": "2025-12-03",
+"dueDate": "2025-12-24",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-48633",
+"vendorProject": "Android",
+"product": "Framework",
+"vulnerabilityName": "Android Framework Information Disclosure Vulnerability",
+"dateAdded": "2025-12-02",
+"dueDate": "2025-12-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-48572",
+"vendorProject": "Android",
+"product": "Framework",
+"vulnerabilityName": "Android Framework Privilege Escalation Vulnerability",
+"dateAdded": "2025-12-02",
+"dueDate": "2025-12-23",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2021-26829",
+"vendorProject": "OpenPLC",
+"product": "ScadaBR",
+"vulnerabilityName": "OpenPLC ScadaBR Cross-site Scripting Vulnerability",
+"dateAdded": "2025-11-28",
+"dueDate": "2025-12-19",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-61757",
+"vendorProject": "Oracle",
+"product": "Fusion Middleware",
+"vulnerabilityName": "Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability",
+"dateAdded": "2025-11-21",
+"dueDate": "2025-12-12",
+"knownRansomwareCampaignUse": "Unknown"
+},
+{
+"cveID": "CVE-2025-13223",
+"vendorProject": "Google",
+"product": "Chromium V8",
+"vulnerabilityName": "Google Chromium V8 Type Confusion Vulnerability",
+"dateAdded": "2025-11-19",
+"dueDate": "2025-12-10",
+"knownRansomwareCampaignUse": "Unknown"
+}
+]
+}
