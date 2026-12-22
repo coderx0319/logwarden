@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogWarden</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>LogWarden</h1>
+  <p id="status" role="status">Connecting…</p>
+</header>
+<dl id="totals"></dl>
+<main>
+  <section aria-labelledby="queue-h">
+    <h2 id="queue-h">Alert queue</h2>
+    <div id="queue"></div>
+  </section>
+  <section aria-labelledby="case-h" id="case">
+    <h2 id="case-h">Investigation</h2>
+    <div id="detail"><p class="quiet">Select an alert to see its evidence.</p></div>
+  </section>
+</main>
+<section class="wide" aria-labelledby="kev-h">
+  <h2 id="kev-h">Exploited now, on our assets</h2>
+  <p id="feed" class="quiet"></p>
+  <div class="scroll"><table id="kev"></table></div>
+</section>
+<section class="wide" aria-labelledby="rt-h">
+  <h2 id="rt-h">Attacking our own AI</h2>
+  <p class="quiet">Simulated worst case: a model that obeys every injected instruction it can see.</p>
+  <div class="scroll"><table id="redteam"></table></div>
+</section>
+<section class="wide" aria-labelledby="ev-h">
+  <h2 id="ev-h">Latest events</h2>
+  <p class="quiet">Synthetic telemetry. Accounts and addresses are pseudonymised before storage.</p>
+  <div class="scroll"><table id="events"></table></div>
+</section>
+<script src="/app.js" defer></script>
+</body>
+</html>
